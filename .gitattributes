@@ -1,0 +1,8 @@
+# Keep the portable build byte-for-byte: no line-ending conversion
+GRF_Visualizer.exe -text
+_internal/** -text
+THIRD_PARTY_LICENSES/** -text
+
+# Bundled runtime is third-party; keep it out of GitHub language stats
+_internal/** linguist-vendored
+THIRD_PARTY_LICENSES/** linguist-vendored

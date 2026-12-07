@@ -1,5 +1,1 @@
-# Portable build output is distributed via GitHub Releases, not committed
-GRF_Visualizer.exe
-_internal/
-THIRD_PARTY_LICENSES/
-*.zip
+/*.zip

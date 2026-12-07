@@ -52,7 +52,7 @@ GRF Visualizer 補上這一塊，讓研究者在受試者落地的同時就能�
 
 ## 下載與使用
 
-1. 到本 repo 的 [**Releases**](../../releases/latest) 下載 `GRF_Visualizer_Compact_Windows_x64_20261029.zip`。
+1. 在本 repo 頁面按綠色的 **Code → Download ZIP**（或 `git clone`）。
 2. 解壓縮到一般資料夾，雙擊 `GRF_Visualizer.exe`。不需要安裝 Python。
    - `_internal` 資料夾必須和 exe 放在一起。
    - 第一次開啟若出現「Windows 已保護您的電腦」，請按「其他資訊 → 仍要執行」。
@@ -63,12 +63,13 @@ GRF Visualizer 補上這一塊，讓研究者在受試者落地的同時就能�
 
 | 檔案 | 說明 |
 |---|---|
+| `GRF_Visualizer.exe` | 主程式（Windows x64 免安裝版） |
+| `_internal/` | 打包的 Python 執行環境與套件，需與 exe 放在同一層 |
 | `使用說明.md` | 完整操作說明：資料匯入、雙力板、計算方式、力板通訊協定 |
 | `開始使用.txt` | 快速上手 |
 | `examples/` | 合成範例資料（有欄名 CSV、無欄名 TXT、Excel XLS） |
-| `build-info.json` | 免安裝版的打包資訊與套件版本 |
-
-免安裝版執行檔（含第三方授權 `THIRD_PARTY_LICENSES/`）放在 Releases 的 ZIP 中。
+| `build-info.json` | 打包資訊與套件版本 |
+| `THIRD_PARTY_LICENSES/` | 第三方套件授權 |
 
 ## 技術
 
